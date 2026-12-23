@@ -1,9 +1,5 @@
 <div align="center">
-
-<img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1600&q=85" width="100%" alt="Bright, calm workspace with a desk and plants" />
-
-<br/>
-
+  
 # Hey, I'm Babin 👋
 
 ### Flutter Developer · Mobile App Engineer
